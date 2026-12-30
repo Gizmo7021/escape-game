@@ -1,6 +1,6 @@
 # Titre de l'escape game
 
-Projet conçu en équipe avec : Vencia Bozieux
+Projet conçu en équipe avec : anonyme
 
 ## Le public cible
 
